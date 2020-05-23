@@ -1,4 +1,4 @@
-# Bem vindo ao Tech Talk wiki!
+# Wiki!
 _Conhecimentos que valem partilhar_
 
 > _O Tech Talk é um grupo de pessoas apaixonadas e entusiastas por tecnologias, dispostos a partilhar conhecimentos numa sessão de conversa amena e super amigável_.
