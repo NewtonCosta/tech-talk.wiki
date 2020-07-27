@@ -31,7 +31,7 @@ Já ficamos todos gratos por isso, basta apenas entrar em contato com os [organi
 É recomendável, isto para o enriquecimento da conversa e melhor compreensão do grupo.
 
 ### 10. Hmm faz sentido! E quanto a estrutura da mesma?
-Sabemos que és criado, traga a sua estrutura, o fluxo, o designer que melhor se enquadre no seu estilo e tema de conversa, _é através da criação que se conhece o criador, não é verdade?_
+Sabemos que és criador, traga a sua estrutura, o fluxo, o designer que melhor se enquadre no seu estilo e tema de conversa, _é através da criação que se conhece o criador, não é verdade?_
 
 ### 11. Mas, calma! Tudo isto deve ter alguma empresa por trás, certo?
 Nop, o [Tech Talk](https://www.meetup.com/pt-BR/tech-talk-angola/) foi idealizado para unir pessoas, para criar sinergia, parcerias, amizade, network profissional, e o mais importante: **partilha de conhecimento sem interesses ocultos**, e temos conseguido muito bem, graças as pessoas que se identificam e se juntam ao grupo. Não há formalidades, não há cunho empresarial, _é open e é free!_
